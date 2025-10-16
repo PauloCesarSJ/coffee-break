@@ -1,0 +1,49 @@
+{
+  "menuItems": [
+    {
+      "title": "Café Especial",
+      "description": "Grãos selecionados, torra média, notas de chocolate e nozes",
+      "price": "R$ 8,90"
+    },
+    {
+      "title": "Cappuccino Artesanal",
+      "description": "Espresso duplo, leite vaporizado, espuma cremosa e cacau",
+      "price": "R$ 12,90"
+    },
+    {
+      "title": "Chá Especial",
+      "description": "Seleção de chás de ervas, frutas e blends exclusivos",
+      "price": "R$ 9,90"
+    },
+    {
+      "title": "Croissant Artesanal",
+      "description": "Feito diariamente com manteiga francesa premium",
+      "price": "R$ 7,90"
+    },
+    {
+      "title": "Macarons",
+      "description": "Sabores clássicos: framboesa, baunilha, chocolate, pistache",
+      "price": "R$ 6,90"
+    },
+    {
+      "title": "Brownie Belga",
+      "description": "Intenso, com nozes e calda de chocolate 70% cacau",
+      "price": "R$ 10,90"
+    },
+    {
+      "title": "Torta de Limão",
+      "description": "Massa amanteigada, recheio cremoso e merengue italiano",
+      "price": "R$ 12,90"
+    },
+    {
+      "title": "Brigadeiro Gourmet",
+      "description": "Feito com chocolate 70% cacau e granulados especiais",
+      "price": "R$ 4,90"
+    },
+    {
+      "title": "Suco Natural",
+      "description": "Laranja, morango ou abacaxi, feito na hora",
+      "price": "R$ 9,90"
+    }
+  ]
+}

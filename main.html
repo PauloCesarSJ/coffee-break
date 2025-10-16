@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coffee Break | Serviço Premium</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <i class="fas fa-mug-hot"></i>
+                Coffee<span>Break</span>
+            </a>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Serviços</a></li>
+                <li><a href="#menu">Cardápio</a></li>
+                <li><a href="#reservations">Reservas</a></li>
+                <li><a href="#contact">Contato</a></li>
+            </ul>
+            
+            <div class="header-buttons">
+                <a href="html/login.html" class="btn btn-secondary">login</a>
+                <button id="menu-toggle" class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="accent-box">SERVIÇO PREMIUM</div>
+                <h1>Experiências de <span class="text-accent">Coffee Break</span> memoráveis</h1>
+                <p>Serviço premium de coffee breaks para empresas e eventos. Combinamos qualidade excepcional, apresentação impecável e atendimento personalizado para transformar seu evento em uma experiência única.</p>
+                
+                <div class="cta-container">
+                    <a href="#reservations" class="btn btn-primary">Reservar Agora</a>
+                    <a href="#menu" class="btn btn-secondary">Ver Cardápio</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Serviços -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-title">
+                <h2>Nossos Serviços</h2>
+                <p>Oferecemos soluções completas para todos os tipos de eventos</p>
+            </div>
+            
+            <div class="service-grid">
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Eventos Corporativos</h3>
+                    <p>Reuniões, conferências, treinamentos e workshops com serviços de coffee break profissional que impressionam seus convidados e colaboradores.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-calendar-day"></i>
+                    </div>
+                    <h3>Serviço Contínuo</h3>
+                    <p>Fornecimento diário ou semanal para escritórios e espaços de coworking. Mantenha sua equipe motivada e produtiva com cafés especiais e opções saudáveis.</p>
+                </div>
+                
+                <div class="service-item">
+                    <div class="service-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h3>Eventos Especiais</h3>
+                    <p>Casamentos, aniversários, inaugurações e celebrações especiais com cardápios personalizados e apresentação sofisticada.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cardápio -->
+    <section id="menu" class="menu">
+        <div class="container">
+            <div class="section-title">
+                <h2>Cardápio Premium</h2>
+                <p>Seleção de produtos artesanais de alta qualidade</p>
+            </div>
+            
+            <div class="menu-carousel-container">
+                <div class="menu-carousel-wrapper" id="menuCarousel">
+                    <!-- Os grupos de itens serão inseridos via JavaScript -->
+                </div>
+                
+                <div class="menu-controls">
+                    <button class="menu-control" id="prevMenu" aria-label="Slide anterior">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <button class="menu-control" id="nextMenu" aria-label="Próximo slide">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="menu-indicators" id="menuIndicators">
+                    <!-- Os indicadores serão inseridos via JavaScript -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reservas -->
+    <section id="reservations" class="reservations">
+        <div class="container">
+            <div class="section-title">
+                <h2>Reserve seu Coffee Break</h2>
+                <p>Preencha o formulário e entraremos em contato para detalhes</p>
+            </div>
+            
+            <div class="form-container">
+                <form class="form-contato">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="nome">Nome Completo *</label>
+                            <input type="text" id="signup-name" placeholder="Nome completo" required autocomplete="name" inputmode="text">
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                             <input type="email" id="signup-email" placeholder="Email" required autocomplete="email" inputmode="email">
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="telefone">Telefone *</label>
+                            <input type="tel" id="telefone" placeholder="Numero" required autocomplete="Numero" inputmode="Numero" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="event-type">Tipo de Evento *</label>
+                            <select id="event-type" required>
+                                <option value="">Selecione uma opção</option>
+                                <option value="corporate">Corporativo</option>
+                                <option value="wedding">Casamento</option>
+                                <option value="birthday">Aniversário</option>
+                                <option value="other">Outro</option>
+                            </select>
+                        </div>
+                    </div>
+                    
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Data do Evento *</label>
+                            <input type="date" id="date" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="mensagem">Mensagem</label>
+                        <textarea id="mensagem" rows="4"></textarea>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Solicitar Reserva</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-about">
+                    <div class="footer-title">Coffee Break</div>
+                    <p>Serviço premium de coffee breaks para eventos corporativos e celebrações especiais.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook"></i></a>
+                        <a href="#" aria-label="WhatsApp"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-links-section">
+                    <div class="footer-title">Links Rápidos</div>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#services">Serviços</a></li>
+                        <li><a href="#menu">Cardápio</a></li>
+                        <li><a href="#reservations">Reservas</a></li>
+                        <li><a href="#contact">Contato</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <div class="footer-title">Contato</div>
+                    <p><i class="fas fa-map-marker-alt"></i> Av. Paulista, 1000 - São Paulo, SP</p>
+                    <p><i class="fas fa-phone"></i> (11) 9999-8888</p>
+                    <p><i class="fas fa-envelope"></i> contato@coffeebreak.com.br</p>
+                    <p><i class="fas fa-clock"></i> Seg-Sex: 8h-20h | Sáb: 9h-18h</p>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                &copy; 2023 Coffee Break. Todos os direitos reservados.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Botão de Voltar ao Topo -->
+    <button id="back-to-top" class="back-to-top" aria-label="Voltar ao topo"><i class="fas fa-arrow-up"></i></button>
+
+    <script src="script.js"></script>
+</body>
+</html>
